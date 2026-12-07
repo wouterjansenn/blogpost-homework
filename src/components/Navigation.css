@@ -1,0 +1,63 @@
+/*--------------------- link decoration ------------------------------*/
+
+nav ul a {
+    text-decoration: none;
+}
+
+nav ul a:visited {
+    text-decoration: none;
+}
+
+.active-menu-link {
+    border-bottom: 1px solid #38E991;
+    color: #38E991;
+}
+
+.default-menu-link {
+    color: white;
+    border-bottom: 1px solid transparent;
+}
+
+/*---------------------------- nav styling ----------------------------*/
+nav {
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+}
+
+nav li {
+    padding: 0 20px;
+    list-style: none;
+}
+
+
+
+/*---------------------------- re-useables ----------------------------------*/
+.outer-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+    background-color: #242020;
+}
+
+.inner-container{
+    flex-basis: 1600px;
+    display: flex;
+    flex-direction: row;
+    margin: 0 20px;
+    align-items: center;
+}
+
+/*------------------ image ----------------------------*/
+
+.image-wrapper {
+    width: 150px ;
+}
+
+.image-wrapper img {
+    width: 100%;
+}
