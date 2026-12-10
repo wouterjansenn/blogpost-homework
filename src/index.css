@@ -1,5 +1,11 @@
 /*In dit bestand plaats je alle algemene styling die geldt voor de gehele applicatie*/
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 :root {
   --color-primary: #38E991;
   --color-secondary: #2C2F39;
@@ -55,3 +61,24 @@ h4 {
 p {
   margin-block: 0.5em;
 }
+
+.error-message {
+  color: red;
+}
+
+.outer-container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: center;
+
+}
+
+.inner-container{
+  flex-basis: 1600px;
+  display: flex;
+  flex-direction: column;
+  margin: 0 20px;
+  align-items: center;
+}
+

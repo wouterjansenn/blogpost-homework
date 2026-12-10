@@ -1,19 +1,18 @@
-import posts from '../constants/data.json'
-import { Link } from 'react-router-dom'
+import {Link} from "react-router-dom";
 
 
-function BlogComponentHomePage(){
-    const postInformation = posts.map((post) => {
+function BlogComponentHomePage({blogs}){
+    const blogInformation = blogs.map((blog) => {
         return (
-            <article key={post.id}>
-                <h4> <Link to={`/blogpost/${post.id}`}>{post.title}</Link>({post.author})</h4>
-                <p>{post.comments} reacties {post.shares} gedeeld.</p>
+            <article key={blog.id}>
+                <h4> <Link to={`/blogpost/${blog.id}`} className="green-color-link">{blog.title}</Link>({blog.author})</h4>
+                <p>{blog.comments} reacties {blog.shares} gedeeld.</p>
             </article>
         )
     })
     return (
     <>
-        {postInformation}
+        {blogInformation}
     </>
     )
 }

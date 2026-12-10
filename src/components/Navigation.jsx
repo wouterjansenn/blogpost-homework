@@ -4,9 +4,9 @@ import logo from '../assets/logo-black.png'
 
 function Navigation() {
     return (
-        <header className="outer-container">
+        <header className="outer-container header-background-color">
 
-            <div className="inner-container">
+            <div className="inner-container inner-container-nav">
                 <div className="image-wrapper">
                     <img src={logo} alt="Logo"/>
                 </div>

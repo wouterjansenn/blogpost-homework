@@ -9,8 +9,8 @@ nav ul a:visited {
 }
 
 .active-menu-link {
-    border-bottom: 1px solid #38E991;
-    color: #38E991;
+    border-bottom: 1px solid var(--color-primary);
+    color: var(--color-primary);
 }
 
 .default-menu-link {
@@ -33,23 +33,12 @@ nav li {
     list-style: none;
 }
 
-
-
-/*---------------------------- re-useables ----------------------------------*/
-.outer-container {
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-    justify-content: center;
-    background-color: #242020;
+.header-background-color {
+    background-color: var(--color-secondary);
 }
 
-.inner-container{
-    flex-basis: 1600px;
-    display: flex;
+.inner-container.inner-container-nav {
     flex-direction: row;
-    margin: 0 20px;
-    align-items: center;
 }
 
 /*------------------ image ----------------------------*/
