@@ -1,0 +1,9 @@
+.blog-post-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: var(--color-white);
+    width: 700px;
+    align-items: center;
+}
+
