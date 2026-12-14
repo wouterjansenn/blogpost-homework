@@ -81,4 +81,8 @@ p {
   margin: 0 20px;
   align-items: center;
 }
+.homepage-background-color {
+  background-color: lightgrey;
+  min-height: 100vh;
+}
 

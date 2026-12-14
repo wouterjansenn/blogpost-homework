@@ -1,4 +1,5 @@
 import React from 'react';
+import './FormInput.css'
 
 function FormInput({register, registerField, labelField, userInterfaceName, rules, type, error}){
     return(
@@ -13,7 +14,8 @@ function FormInput({register, registerField, labelField, userInterfaceName, rule
                     {...register(registerField, rules)}>
                 </textarea>
             ) : (
-            <input type={type}
+            <input className='input-style'
+                type={type}
                    id={labelField}
                    {...register(registerField, {
                        required: {
